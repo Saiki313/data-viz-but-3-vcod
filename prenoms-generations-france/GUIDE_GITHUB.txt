@@ -1,0 +1,19 @@
+1. Décompresser prenoms_generations_dashboard.zip.
+2. Ouvrir un terminal dans le dossier décompressé.
+3. Créer un dépôt vide sur GitHub.
+4. Exécuter les commandes suivantes en remplaçant l'URL par celle de ton dépôt :
+
+   git init
+   git add .
+   git commit -m "Ajout du tableau de bord sur les prenoms"
+   git branch -M main
+   git remote add origin https://github.com/TON-COMPTE/NOM-DU-DEPOT.git
+   git push -u origin main
+
+5. Vérifier que app.py, README.md, PARTIE_1_INTEGRITE.md et requirements.txt sont bien sur GitHub.
+6. Pour tester localement :
+
+   py -m pip install -r requirements.txt
+   py -m streamlit run app.py
+
+Le tableau de bord télécharge automatiquement les données nationales de l'INSEE au lancement.
