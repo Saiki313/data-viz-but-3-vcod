@@ -8,7 +8,7 @@ Réponse courte : il n'y a pas un seul classement. La Chine est n°1 en émissio
 Année de référence : 2024. Les agrégats (« World », « Europe »…) sont exclus, je garde uniquement les lignes avec un code ISO.
 ---
 1. Deux visualisations, deux histoires
-![Total vs par habitant](emissions-co2/fig1_total_vs_habitant.png)
+![Total vs par habitant](fig1_total_vs_habitant.png)
 Ce sont les mêmes données, mais pas le même indicateur.
 En total, la Chine arrive en tête avec 12 401 Mt (33 % du total mondial), devant les États-Unis (4 912 Mt) et l'Inde (3 176 Mt). Dix pays émettent 71 % du CO₂ mondial alors qu'ils représentent environ 49 % de la population. Mais les plus gros émetteurs sont aussi les plus peuplés.
 Par habitant, le classement s'inverse : le top 10 est dominé par des pays pétroliers peu peuplés (Qatar 33,2 t/hab, Bahreïn, Koweït, EAU). La Chine n'est même plus dans le top 10 (8,7 t/hab) et l'Inde est très en dessous (2,2 t/hab). Un Qatari émet environ 15 fois plus qu'un Indien, mais le Qatar pèse moins de 0,3 % du total mondial.
