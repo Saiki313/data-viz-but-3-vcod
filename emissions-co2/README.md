@@ -35,7 +35,6 @@ Ce graphique accumule les défauts : titre vide de sens « CO2 », ni unité, ni
 Un seul graphique pour les deux indicateurs : chaque point est un pays (axe x = émissions totales, axe y = par habitant, taille = population). On voit d'un coup d'œil que la Chine et l'Inde sont « grosses » mais à des niveaux par habitant très différents, que les États-Unis cumulent un gros total et un fort niveau par habitant, et que le Qatar est un petit pays très émetteur par personne. La ligne en pointillé indique la moyenne pondérée de ces pays (4,6 t/hab).
 
 Règles GoldenViz mobilisées
-N°	Règle	Application
 1	Titre clair	Chaque graphique a un titre qui énonce le message et l'année.
 2 et 3	Étiquettes d'axes, unités et échelle	Axes nommés avec leur unité (Mt CO₂, t CO₂/hab), échelle log signalée dans l'axe.
 5	Contexte d'annotation	Ligne de la moyenne pondérée et pays clés étiquetés.
@@ -43,7 +42,9 @@ N°	Règle	Application
 9	Étiquetage direct	Noms des pays écrits directement sur les points et les courbes, pas de légende à décoder.
 12	Trier les barres catégorielles	Barres triées par valeur dans les diagrammes.
 17	Échelle appropriée	Barres à partir de zéro ; l'échelle log du nuage de points est justifiée par l'écart d'ordres de grandeur et indiquée.
+
 ---
+
 5. Limites et risques de mauvaise interprétation
 Émissions territoriales ≠ responsabilité. Les données comptent le CO₂ émis sur le territoire. Une partie des émissions chinoises sert à produire des biens consommés ailleurs. En consommation, la France passe de 3,9 à 6,0 t/hab, le Royaume-Uni de 4,6 à 7,2 t/hab, alors que la Chine baisse de 8,7 à 7,7 t/hab.
 Aucun indicateur ne suffit seul. Le total masque la population, le par-habitant masque le poids réel du pays.
@@ -51,6 +52,8 @@ Moyenne ≠ individu. Une moyenne nationale cache les inégalités internes (ric
 Choix arbitraires à documenter. J'ai gardé les pays de plus d'1 million d'habitants pour le classement par habitant, sinon on comparerait des micro-territoires. Le top 10 dépend de ce seuil.
 Périmètre limité. Je ne compte que le CO₂ fossile et le ciment, sans la déforestation ni les autres gaz à effet de serre (méthane…), ce qui peut modifier le classement.
 Incertitude non représentée. Ce sont des estimations, parfois peu fiables selon les pays, et les petits écarts entre pays proches dans le classement ne sont pas forcément significatifs.
+
 ---
 Conclusion
+
 On peut affirmer sans déformer l'information que la Chine émet aujourd'hui le plus de CO₂ (un tiers du total), que les États-Unis restent les plus gros émetteurs historiques et que les pays du Golfe sont les plus gros émetteurs par habitant. Aucun de ces classements n'est faux : un graphique honnête doit dire à quelle question il répond.
