@@ -37,8 +37,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Une connexion Internet est nécessaire pour récupérer le fichier de données.
 
-## Déploiement
-
-Le dépôt peut être publié sur GitHub puis connecté à [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud). Définir `app.py` comme fichier principal. Aucun fichier de données local ni secret n’est requis.
